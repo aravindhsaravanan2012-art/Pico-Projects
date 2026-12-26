@@ -1,0 +1,24 @@
+# Light Meter
+
+A needle on a servo shows how bright the room is.
+
+## Parts
+Pico 2 W, breadboard, jumper wires, SG90 servo, photoresistor,
+10k resistor, printed servo base, printed needle, paper dial
+
+## Wiring
+- Photoresistor: 3V3 to GP28
+- 10k resistor: GP28 to GND
+- Servo signal: GP16
+- Servo red: VBUS
+- Servo brown: GND
+
+## Problems and fixes
+- The reading stayed about the same with the light on or off.
+  I removed the photoresistor and still got readings,
+  so I checked the GP28 and GND wiring.
+
+## What I learned
+A voltage divider turns light into a voltage the Pico can read.
+
+## Next ideas
