@@ -1,0 +1,26 @@
+# Two-Player Reaction Game
+
+When the LED lights up, the first player to press their button wins.
+Pressing too early loses the round. A screen shows the winner and score.
+
+## Parts
+Pico 2 W, breadboard, jumper wires, LED, 220 ohm resistor,
+2 push buttons, LCD1602 I2C screen
+
+## Wiring
+- LED: GP16 (through 220 ohm) to GND
+- Player 1 button: GP15 and GND
+- Player 2 button: GP13 and GND
+- Screen SDA: GP6
+- Screen SCL: GP7
+- Screen VCC: VBUS
+- Screen GND: GND
+
+## Problems and fixes
+- IndexError at startup: the Pico could not find the screen.
+  An I2C scan showed [] until the screen wiring was fixed.
+  After that it showed [39].
+
+## Next ideas
+- Add a buzzer
+- Design a 3D printed case
